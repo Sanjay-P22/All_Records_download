@@ -1,5 +1,7 @@
 // Frontend: gets all text and links from the Java backend, then draws the page.
-const API_URL = "http://localhost:8080/api/data";
+const API_URL = (location.hostname === "localhost" || location.hostname === "127.0.0.1")
+  ? "http://localhost:8080/api/data"
+  : "data.json";
 let UI, DOCS, STATES;
 let lang = "en", current = null, stateIdx = 0;
 try { const s = localStorage.getItem("lang"); if (s === "kn" || s === "en") lang = s; } catch (e) {}
