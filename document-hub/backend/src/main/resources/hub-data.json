@@ -1,0 +1,182 @@
+{
+  "ui": {
+    "en": {
+      "title": "Find your government document",
+      "lead": "Pick a document. We show the steps and take you to the official website, so you download the real file safely.",
+      "note": "This site is a guide only. We never ask for your Aadhaar, PAN, voter or ration card number, and we never see your OTP. Always enter details on the official website that opens.",
+      "choose": "Choose a document",
+      "follow": "Follow these steps:",
+      "need": "You will need:",
+      "state": "Your state",
+      "brand": "Document Hub",
+      "tag": "Official-portal guide",
+      "trust": [
+        "No login needed",
+        "We store none of your data",
+        "Official government links only"
+      ],
+      "official": "Opens the official government website",
+      "steps": "Steps"
+    },
+    "kn": {
+      "title": "ನಿಮ್ಮ ಸರ್ಕಾರಿ ದಾಖಲೆಯನ್ನು ಹುಡುಕಿ",
+      "lead": "ಒಂದು ದಾಖಲೆಯನ್ನು ಆರಿಸಿ. ನಾವು ಹಂತಗಳನ್ನು ತೋರಿಸಿ ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್‌ಗೆ ಕರೆದೊಯ್ಯುತ್ತೇವೆ, ಹಾಗಾಗಿ ನೀವು ಅಸಲಿ ಫೈಲ್ ಅನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಬಹುದು.",
+      "note": "ಈ ಸೈಟ್ ಕೇವಲ ಮಾರ್ಗದರ್ಶಿ. ನಿಮ್ಮ ಆಧಾರ್, ಪ್ಯಾನ್, ಮತದಾರರ ಅಥವಾ ಪಡಿತರ ಚೀಟಿ ಸಂಖ್ಯೆಯನ್ನು ನಾವು ಕೇಳುವುದಿಲ್ಲ, ನಿಮ್ಮ OTP ಅನ್ನು ನೋಡುವುದೂ ಇಲ್ಲ. ವಿವರಗಳನ್ನು ಯಾವಾಗಲೂ ತೆರೆಯುವ ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿಯೇ ನಮೂದಿಸಿ.",
+      "choose": "ದಾಖಲೆಯನ್ನು ಆರಿಸಿ",
+      "follow": "ಈ ಹಂತಗಳನ್ನು ಅನುಸರಿಸಿ:",
+      "need": "ನಿಮಗೆ ಬೇಕಾಗಿರುವುದು:",
+      "state": "ನಿಮ್ಮ ರಾಜ್ಯ",
+      "brand": "ಡಾಕ್ಯುಮೆಂಟ್ ಹಬ್",
+      "tag": "ಅಧಿಕೃತ ಪೋರ್ಟಲ್ ಮಾರ್ಗದರ್ಶಿ",
+      "trust": [
+        "ಲಾಗಿನ್ ಬೇಡ",
+        "ನಿಮ್ಮ ಮಾಹಿತಿಯನ್ನು ಸಂಗ್ರಹಿಸುವುದಿಲ್ಲ",
+        "ಅಧಿಕೃತ ಸರ್ಕಾರಿ ಲಿಂಕ್‌ಗಳು ಮಾತ್ರ"
+      ],
+      "official": "ಅಧಿಕೃತ ಸರ್ಕಾರಿ ವೆಬ್‌ಸೈಟ್ ತೆರೆಯುತ್ತದೆ",
+      "steps": "ಹಂತಗಳು"
+    }
+  },
+  "docs": {
+    "aadhaar": {
+      "url": "https://myaadhaar.uidai.gov.in/",
+      "en": {
+        "name": "Aadhaar card",
+        "short": "Download e-Aadhaar PDF",
+        "cta": "Open UIDAI website",
+        "need": "Registered mobile number",
+        "steps": [
+          "Keep your registered mobile phone ready. The OTP comes to it.",
+          "Open the official UIDAI site with the button below and choose Download Aadhaar.",
+          "Enter your 12-digit Aadhaar number (or Virtual ID) and the captcha.",
+          "Enter the OTP and download the PDF. The password is the first 4 letters of your name in capitals plus your birth year."
+        ]
+      },
+      "kn": {
+        "name": "ಆಧಾರ್ ಕಾರ್ಡ್",
+        "short": "ಇ-ಆಧಾರ್ PDF ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ",
+        "cta": "UIDAI ವೆಬ್‌ಸೈಟ್ ತೆರೆಯಿರಿ",
+        "need": "ನೋಂದಾಯಿತ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ",
+        "steps": [
+          "ನೋಂದಾಯಿತ ಮೊಬೈಲ್ ಫೋನ್ ಹತ್ತಿರ ಇಟ್ಟುಕೊಳ್ಳಿ. OTP ಅದಕ್ಕೆ ಬರುತ್ತದೆ.",
+          "ಕೆಳಗಿನ ಬಟನ್ ಮೂಲಕ ಅಧಿಕೃತ UIDAI ಸೈಟ್ ತೆರೆದು Download Aadhaar ಆಯ್ಕೆಮಾಡಿ.",
+          "12 ಅಂಕಿಯ ಆಧಾರ್ ಸಂಖ್ಯೆ (ಅಥವಾ ವರ್ಚುವಲ್ ID) ಮತ್ತು ಕ್ಯಾಪ್ಚಾ ನಮೂದಿಸಿ.",
+          "OTP ನಮೂದಿಸಿ ಮತ್ತು PDF ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ. ಪಾಸ್‌ವರ್ಡ್: ನಿಮ್ಮ ಹೆಸರಿನ ಮೊದಲ 4 ಅಕ್ಷರಗಳು (ಇಂಗ್ಲಿಷ್ ದೊಡ್ಡಕ್ಷರ) ಮತ್ತು ಹುಟ್ಟಿದ ವರ್ಷ."
+        ]
+      }
+    },
+    "pan": {
+      "url": "https://www.incometax.gov.in/iec/foportal/",
+      "en": {
+        "name": "PAN card",
+        "short": "Download e-PAN PDF",
+        "cta": "Open Income Tax portal",
+        "need": "PAN number, Aadhaar number, mobile or email",
+        "steps": [
+          "Keep your PAN number and Aadhaar-linked mobile or email ready.",
+          "Open the official e-PAN page with the button below.",
+          "Enter your PAN, Aadhaar number and date of birth, then verify with the OTP.",
+          "Download the e-PAN PDF. Your date of birth is the file password (DDMMYYYY)."
+        ]
+      },
+      "kn": {
+        "name": "ಪ್ಯಾನ್ ಕಾರ್ಡ್",
+        "short": "ಇ-ಪ್ಯಾನ್ PDF ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ",
+        "cta": "ಆದಾಯ ತೆರಿಗೆ ಪೋರ್ಟಲ್ ತೆರೆಯಿರಿ",
+        "need": "ಪ್ಯಾನ್ ಸಂಖ್ಯೆ, ಆಧಾರ್ ಸಂಖ್ಯೆ, ಮೊಬೈಲ್ ಅಥವಾ ಇಮೇಲ್",
+        "steps": [
+          "ನಿಮ್ಮ ಪ್ಯಾನ್ ಸಂಖ್ಯೆ ಮತ್ತು ಆಧಾರ್‌ಗೆ ಜೋಡಿಸಿದ ಮೊಬೈಲ್ ಅಥವಾ ಇಮೇಲ್ ಸಿದ್ಧವಿರಲಿ.",
+          "ಕೆಳಗಿನ ಬಟನ್ ಮೂಲಕ ಅಧಿಕೃತ ಇ-ಪ್ಯಾನ್ ಪುಟ ತೆರೆಯಿರಿ.",
+          "ಪ್ಯಾನ್, ಆಧಾರ್ ಸಂಖ್ಯೆ ಮತ್ತು ಜನ್ಮ ದಿನಾಂಕ ನಮೂದಿಸಿ, ನಂತರ OTP ಯಿಂದ ಪರಿಶೀಲಿಸಿ.",
+          "ಇ-ಪ್ಯಾನ್ PDF ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ. ಜನ್ಮ ದಿನಾಂಕವೇ ಫೈಲ್‌ನ ಪಾಸ್‌ವರ್ಡ್ (DDMMYYYY)."
+        ]
+      }
+    },
+    "voter": {
+      "url": "https://voters.eci.gov.in/",
+      "en": {
+        "name": "Voter ID (e-EPIC)",
+        "short": "Download digital voter ID",
+        "cta": "Open Voter portal",
+        "need": "EPIC number and a mobile number linked to it",
+        "steps": [
+          "Open the Election Commission voter portal with the button below.",
+          "Log in with your mobile number and OTP (create an account the first time).",
+          "Choose Download e-EPIC and enter your EPIC number or form reference number.",
+          "Complete the face or OTP check and download the PDF."
+        ]
+      },
+      "kn": {
+        "name": "ಮತದಾರರ ಗುರುತಿನ ಚೀಟಿ (ಇ-ಎಪಿಕ್)",
+        "short": "ಡಿಜಿಟಲ್ ಮತದಾರರ ID ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ",
+        "cta": "ಮತದಾರರ ಪೋರ್ಟಲ್ ತೆರೆಯಿರಿ",
+        "need": "EPIC ಸಂಖ್ಯೆ ಮತ್ತು ಅದಕ್ಕೆ ಜೋಡಿಸಿದ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ",
+        "steps": [
+          "ಕೆಳಗಿನ ಬಟನ್ ಮೂಲಕ ಚುನಾವಣಾ ಆಯೋಗದ ಮತದಾರರ ಪೋರ್ಟಲ್ ತೆರೆಯಿರಿ.",
+          "ನಿಮ್ಮ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ ಮತ್ತು OTP ಯಿಂದ ಲಾಗಿನ್ ಆಗಿ (ಮೊದಲ ಬಾರಿ ಖಾತೆ ರಚಿಸಿ).",
+          "Download e-EPIC ಆಯ್ಕೆಮಾಡಿ ಮತ್ತು ನಿಮ್ಮ EPIC ಸಂಖ್ಯೆ ಅಥವಾ ಫಾರ್ಮ್ ರೆಫರೆನ್ಸ್ ಸಂಖ್ಯೆ ನಮೂದಿಸಿ.",
+          "ಮುಖ ಅಥವಾ OTP ಪರಿಶೀಲನೆ ಮುಗಿಸಿ, PDF ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ."
+        ]
+      }
+    },
+    "ration": {
+      "states": true,
+      "en": {
+        "name": "Ration card",
+        "short": "Choose your state first",
+        "cta": "Open state portal",
+        "need": "Ration card number or family head's Aadhaar",
+        "steps": [
+          "Ration cards are managed by each state, so first choose your state.",
+          "Open your state's food and civil supplies website.",
+          "Look for options like Ration Card Status, Card Details or Print Ration Card.",
+          "Enter your ration card number or Aadhaar and the OTP, then print or save as PDF."
+        ]
+      },
+      "kn": {
+        "name": "ಪಡಿತರ ಚೀಟಿ",
+        "short": "ಮೊದಲು ನಿಮ್ಮ ರಾಜ್ಯ ಆರಿಸಿ",
+        "cta": "ರಾಜ್ಯದ ಪೋರ್ಟಲ್ ತೆರೆಯಿರಿ",
+        "need": "ಪಡಿತರ ಚೀಟಿ ಸಂಖ್ಯೆ ಅಥವಾ ಕುಟುಂಬದ ಮುಖ್ಯಸ್ಥರ ಆಧಾರ್",
+        "steps": [
+          "ಪಡಿತರ ಚೀಟಿಯನ್ನು ಪ್ರತಿ ರಾಜ್ಯವೂ ನಿರ್ವಹಿಸುತ್ತದೆ, ಆದ್ದರಿಂದ ಮೊದಲು ನಿಮ್ಮ ರಾಜ್ಯ ಆರಿಸಿ.",
+          "ನಿಮ್ಮ ರಾಜ್ಯದ ಆಹಾರ ಮತ್ತು ನಾಗರಿಕ ಪೂರೈಕೆ ವೆಬ್‌ಸೈಟ್ ತೆರೆಯಿರಿ.",
+          "Ration Card Status, Card Details ಅಥವಾ Print Ration Card ಆಯ್ಕೆಗಳನ್ನು ಹುಡುಕಿ.",
+          "ಪಡಿತರ ಚೀಟಿ ಸಂಖ್ಯೆ ಅಥವಾ ಆಧಾರ್ ಮತ್ತು OTP ನಮೂದಿಸಿ, ನಂತರ ಪ್ರಿಂಟ್ ಮಾಡಿ ಅಥವಾ PDF ಆಗಿ ಉಳಿಸಿ."
+        ]
+      }
+    }
+  },
+  "states": [
+    [
+      "Karnataka",
+      "ಕರ್ನಾಟಕ",
+      "https://ahara.karnataka.gov.in/"
+    ],
+    [
+      "Tamil Nadu",
+      "ತಮಿಳುನಾಡು",
+      "https://www.tnpds.gov.in/"
+    ],
+    [
+      "Kerala",
+      "ಕೇರಳ",
+      "https://civilsupplieskerala.gov.in/"
+    ],
+    [
+      "Maharashtra",
+      "ಮಹಾರಾಷ್ಟ್ರ",
+      "https://mahafood.gov.in/"
+    ],
+    [
+      "Delhi",
+      "ದೆಹಲಿ",
+      "https://nfs.delhi.gov.in/"
+    ],
+    [
+      "Other state",
+      "ಬೇರೆ ರಾಜ್ಯ",
+      "https://nfsa.gov.in/portal/ration_card_state_portals_aa"
+    ]
+  ]
+}

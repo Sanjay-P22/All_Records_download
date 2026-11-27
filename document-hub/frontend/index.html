@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Document Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Noto+Sans+Kannada:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="flag" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap bar">
+    <div class="brand">
+      <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><rect x="3" y="3" width="26" height="26" rx="7" fill="var(--navy)"/><path d="M10 11h12M10 16h12M10 21h7" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><circle cx="23" cy="21" r="3" fill="var(--saffron)"/></svg>
+      <div><b id="t-brand"></b><small id="t-tag"></small></div>
+    </div>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-l="en" aria-pressed="true">English</button>
+      <button type="button" data-l="kn" aria-pressed="false">ಕನ್ನಡ</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1 id="t-title"></h1>
+    <p class="lead" id="t-lead"></p>
+    <ul class="trust" id="t-trust"></ul>
+  </section>
+
+  <div class="grid" id="cards" role="group"></div>
+  <section id="panel" hidden aria-live="polite"></section>
+
+  <p class="note" id="t-note"></p>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
